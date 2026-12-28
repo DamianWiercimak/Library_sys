@@ -402,7 +402,7 @@ class App(customtkinter.CTk):
             lbl.grid(row=0, column=0, pady=10, padx=5)
 
 
-        my_reserved = customtkinter.CTkScrollableFrame(self, label_text="My reservations", width=420, height=300)
+        my_reserved = customtkinter.CTkScrollableFrame(self, label_text="My reservation", width=420, height=300)
         my_reserved.grid(row=2, column=1, padx=10, pady=5)
 
         reservations = [b for b in self.lib.books if b.reserved_by == self.current_reader.id]
