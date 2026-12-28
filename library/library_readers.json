@@ -1,0 +1,54 @@
+{
+    "readers": [
+        {
+            "id": 1,
+            "login": "jan_kowalski",
+            "password": "haslo_tajne_123"
+        },
+        {
+            "id": 2,
+            "login": "anna_nowak",
+            "password": "bezpieczne_haslo!45"
+        },
+        {
+            "id": 3,
+            "login": "piotr_wisniewski",
+            "password": "piotrek_2026#"
+        },
+        {
+            "id": 4,
+            "login": "katarzyna_wojcik",
+            "password": "kat_wojcik_pass"
+        },
+        {
+            "id": 6,
+            "login": "magdalena_lewandowska",
+            "password": "magda_ksiazki_88"
+        },
+        {
+            "id": 7,
+            "login": "michal_zielinski",
+            "password": "michal_super_pass!"
+        },
+        {
+            "id": 8,
+            "login": "aleksandra_szymanska",
+            "password": "ola_czytelnik_21"
+        },
+        {
+            "id": 9,
+            "login": "krzysztof_wozniak",
+            "password": "krzysiek_haslo100"
+        },
+        {
+            "id": 10,
+            "login": "damwier",
+            "password": "haslo123"
+        },
+        {
+            "id": 11,
+            "login": "DamOla",
+            "password": "kotpies"
+        }
+    ]
+}

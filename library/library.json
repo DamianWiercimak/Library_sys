@@ -1,0 +1,268 @@
+{
+    "books": [
+        {
+            "id": 1,
+            "title": "Wiedźmin: Ostatnie życzenie",
+            "deadline": "2027-01-09",
+            "is_available": false,
+            "who_read": 1,
+            "reserved_by": null
+        },
+        {
+            "id": 2,
+            "title": "Wiedźmin: Miecz przeznaczenia",
+            "deadline": null,
+            "is_available": true,
+            "who_read": null,
+            "reserved_by": null
+        },
+        {
+            "id": 3,
+            "title": "Wiedźmin: Krew elfów",
+            "deadline": null,
+            "is_available": true,
+            "who_read": null,
+            "reserved_by": null
+        },
+        {
+            "id": 4,
+            "title": "Władca Pierścieni: Drużyna Pierścienia",
+            "deadline": null,
+            "is_available": true,
+            "who_read": null,
+            "reserved_by": null
+        },
+        {
+            "id": 5,
+            "title": "Władca Pierścieni: Dwie wieże",
+            "deadline": "2027-01-07",
+            "is_available": false,
+            "who_read": 4,
+            "reserved_by": null
+        },
+        {
+            "id": 6,
+            "title": "Władca Pierścieni: Powrót króla",
+            "deadline": null,
+            "is_available": true,
+            "who_read": null,
+            "reserved_by": null
+        },
+        {
+            "id": 7,
+            "title": "Hobbit, czyli tam i z powrotem",
+            "deadline": null,
+            "is_available": true,
+            "who_read": null,
+            "reserved_by": null
+        },
+        {
+            "id": 8,
+            "title": "Diuna",
+            "deadline": "2026-12-01",
+            "is_available": false,
+            "who_read": 4,
+            "reserved_by": null
+        },
+        {
+            "id": 9,
+            "title": "Mesjasz Diuny",
+            "deadline": null,
+            "is_available": true,
+            "who_read": null,
+            "reserved_by": null
+        },
+        {
+            "id": 10,
+            "title": "Dzieci Diuny",
+            "deadline": null,
+            "is_available": true,
+            "who_read": null,
+            "reserved_by": null
+        },
+        {
+            "id": 11,
+            "title": "Rok 1984",
+            "deadline": null,
+            "is_available": true,
+            "who_read": null,
+            "reserved_by": null
+        },
+        {
+            "id": 12,
+            "title": "Folwark zwierzęcy",
+            "deadline": "2027-01-01",
+            "is_available": false,
+            "who_read": 2,
+            "reserved_by": null
+        },
+        {
+            "id": 13,
+            "title": "Mistrz i Małgorzata",
+            "deadline": null,
+            "is_available": true,
+            "who_read": null,
+            "reserved_by": null
+        },
+        {
+            "id": 14,
+            "title": "Lalka",
+            "deadline": "2027-01-01",
+            "is_available": false,
+            "who_read": 11,
+            "reserved_by": 10
+        },
+        {
+            "id": 15,
+            "title": "Faraon",
+            "deadline": null,
+            "is_available": true,
+            "who_read": null,
+            "reserved_by": null
+        },
+        {
+            "id": 16,
+            "title": "Zbrodnia i kara",
+            "deadline": null,
+            "is_available": true,
+            "who_read": null,
+            "reserved_by": null
+        },
+        {
+            "id": 17,
+            "title": "Bracia Karamazow",
+            "deadline": null,
+            "is_available": true,
+            "who_read": null,
+            "reserved_by": null
+        },
+        {
+            "id": 18,
+            "title": "Idiota",
+            "deadline": null,
+            "is_available": true,
+            "who_read": null,
+            "reserved_by": null
+        },
+        {
+            "id": 19,
+            "title": "Czysty kod. Podręcznik dobrego programisty",
+            "deadline": "2026-11-30",
+            "is_available": false,
+            "who_read": 3,
+            "reserved_by": 1
+        },
+        {
+            "id": 20,
+            "title": "Architektura oprogramowania w praktyce",
+            "deadline": null,
+            "is_available": true,
+            "who_read": null,
+            "reserved_by": null
+        },
+        {
+            "id": 21,
+            "title": "Wzorce projektowe: Elementy oprogramowania obiektowego",
+            "deadline": null,
+            "is_available": true,
+            "who_read": null,
+            "reserved_by": null
+        },
+        {
+            "id": 22,
+            "title": "Refaktoryzacja. Ulepszanie struktury istniejącego kodu",
+            "deadline": "2027-01-07",
+            "is_available": false,
+            "who_read": 10,
+            "reserved_by": null
+        },
+        {
+            "id": 23,
+            "title": "Solaris",
+            "deadline": null,
+            "is_available": true,
+            "who_read": null,
+            "reserved_by": null
+        },
+        {
+            "id": 24,
+            "title": "Cyberiada",
+            "deadline": "2026-12-15",
+            "is_available": false,
+            "who_read": null,
+            "reserved_by": 10
+        },
+        {
+            "id": 25,
+            "title": "Niezwyciężony",
+            "deadline": "2026-11-22",
+            "is_available": false,
+            "who_read": 8,
+            "reserved_by": 10
+        },
+        {
+            "id": 26,
+            "title": "Opowieści o pilocie Pirxie",
+            "deadline": null,
+            "is_available": true,
+            "who_read": null,
+            "reserved_by": null
+        },
+        {
+            "id": 27,
+            "title": "Nowy wspaniały świat",
+            "deadline": "2026-11-28",
+            "is_available": false,
+            "who_read": 9,
+            "reserved_by": null
+        },
+        {
+            "id": 28,
+            "title": "Autostopem przez Galaktykę",
+            "deadline": null,
+            "is_available": true,
+            "who_read": null,
+            "reserved_by": null
+        },
+        {
+            "id": 29,
+            "title": "Problem trzech ciał",
+            "deadline": null,
+            "is_available": true,
+            "who_read": null,
+            "reserved_by": null
+        },
+        {
+            "id": 30,
+            "title": "Ciemny las",
+            "deadline": "2027-02-06",
+            "is_available": false,
+            "who_read": 10,
+            "reserved_by": null
+        },
+        {
+            "id": 31,
+            "title": "Slownik",
+            "deadline": null,
+            "is_available": true,
+            "who_read": null,
+            "reserved_by": null
+        },
+        {
+            "id": 32,
+            "title": "Święto Ognia",
+            "deadline": null,
+            "is_available": true,
+            "who_read": null,
+            "reserved_by": null
+        },
+        {
+            "id": 33,
+            "title": "Dzikie serce",
+            "deadline": null,
+            "is_available": true,
+            "who_read": null,
+            "reserved_by": null
+        }
+    ]
+}
