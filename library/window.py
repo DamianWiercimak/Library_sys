@@ -90,7 +90,7 @@ class App(customtkinter.CTk):
     def show_librarian_menu(self):
         self.clear_window()
         self.grid_columnconfigure(1, weight=0)
-        title = customtkinter.CTkLabel(self, text="LIBRARIAN", font=("Arial", 18, "bold"))
+        title = customtkinter.CTkLabel(self, text="LIBRARIAN MENU", font=("Arial", 18, "bold"))
         title.grid(row=0, column=0, pady=5)
 
         return_btn = customtkinter.CTkButton(self, text="Return book",command=self.show_return_book)
